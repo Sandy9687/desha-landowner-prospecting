@@ -1,0 +1,56 @@
+{
+ "summary": {
+  "parcels_150ac": 902.0,
+  "private_or_taxable": 821.0,
+  "ifm_candidates": 244.0,
+  "arr_candidates": 246.0,
+  "both": 7.0,
+  "ifm_parcel_acres": 91902.25316373467,
+  "ifm_forest_acres": 82896.56587348072,
+  "arr_parcel_acres": 74058.00665636412,
+  "arr_high_acres": 10430.98533625901,
+  "arr_block_acres": 30510.12616028904
+ },
+ "county_totals": {
+  "forest_acres": 183310.28397593985,
+  "arr_high_acres": 24006.856151912485,
+  "arr_block_acres": 64998.45127789429
+ },
+ "parcels_total": 9663,
+ "steps": {
+  "All parcels": 9663,
+  "150+ acres": 902,
+  "Taxable, mostly outside refuges": 821,
+  "IFM or ARR candidate": 483
+ },
+ "checks": [
+  {
+   "check": "invalid geometries",
+   "count": 3
+  },
+  {
+   "check": "duplicate parcel IDs",
+   "count": 138
+  },
+  {
+   "check": "parcels with no tax area",
+   "count": 4362
+  },
+  {
+   "check": "overlaps over 1 acre between parcels of 40+ ac",
+   "count": 11
+  },
+  {
+   "check": "parcels 40+ ac whose mapped area differs from tax area by over 20%",
+   "count": 330
+  }
+ ],
+ "neighbours": {
+  "small_parcels": 479,
+  "small_acres": 39062.41692020166,
+  "small_forest_ac": 13607.22848856166,
+  "small_block_ac": 11408.410672652382,
+  "touch_ifm": 194,
+  "touch_arr": 346
+ }
+}
